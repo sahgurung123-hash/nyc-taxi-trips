@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" font-family="sans-serif" font-size="12" fill="#191919">
+<rect width="740" height="340" fill="#fff"/>
+<text x="12" y="22" font-size="15">Weekday taxis peak at 6 pm. Weekends have no single peak.</text>
+<path d="M40 300H707" stroke="#e8e8e8"/><text x="32" y="304" text-anchor="end">0</text>
+<path d="M40 225H707" stroke="#e8e8e8"/><text x="32" y="229" text-anchor="end">5</text>
+<path d="M40 150H707" stroke="#e8e8e8"/><text x="32" y="154" text-anchor="end">10</text>
+<path d="M40 75H707" stroke="#e8e8e8"/><text x="32" y="79" text-anchor="end">15</text>
+<text x="40" y="320" text-anchor="middle">12 am</text>
+<text x="127" y="320" text-anchor="middle">3 am</text>
+<text x="214" y="320" text-anchor="middle">6 am</text>
+<text x="301" y="320" text-anchor="middle">9 am</text>
+<text x="388" y="320" text-anchor="middle">12 pm</text>
+<text x="475" y="320" text-anchor="middle">3 pm</text>
+<text x="562" y="320" text-anchor="middle">6 pm</text>
+<text x="649" y="320" text-anchor="middle">9 pm</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="40,226 69,267 98,268 127,284 156,284 185,273 214,214 243,164 272,116 301,127 330,135 359,168 388,142 417,154 446,126 475,130 504,126 533,99 562,76 591,94 620,110 649,103 678,135 707,152"/>
+<polyline fill="none" stroke="#f47230" stroke-width="2" points="40,147 69,204 98,216 127,234 156,249 185,280 214,267 243,254 272,218 301,184 330,159 359,135 388,130 417,134 446,124 475,162 504,162 533,140 562,144 591,124 620,147 649,182 678,165 707,168"/>
+<path d="M520 45h20" stroke="#257de0" stroke-width="3"/><text x="546" y="49">Weekdays</text><path d="M620 45h20" stroke="#f47230" stroke-width="3"/><text x="646" y="49">Weekends</text>
+<text x="12" y="49">Average trips per hour, per day in the sample</text>
+</svg>
